@@ -1,0 +1,103 @@
+:root {
+    --bg-dark: linear-gradient(135deg, #1f1c2c, #928dab);
+    --bg-light: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    --text-dark: #fff;
+    --text-light: #333;
+    --card-dark: rgba(255, 255, 255, 0.1);
+    --card-light: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: all 0.5s ease;
+}
+
+.container {
+    background: var(--card-dark);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 320px;
+    transition: all 0.5s ease;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 1.1em;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #6a5acd;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1em;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8a7be2;
+}
+
+.result {
+    margin-top: 25px;
+    font-size: 1.3em;
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    opacity: 0.7;
+}
+
+/* Light mode */
+body.light-mode {
+    background: var(--bg-light);
+    color: var(--text-light);
+}
+
+body.light-mode .container {
+    background: var(--card-light);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+#themeButton {
+    font-size: 1.3em;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+}
